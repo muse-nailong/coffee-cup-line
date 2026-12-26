@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "3 PM update: I've been empty since noon, holding only hope and ring stains—refill me before I start unionizing with the stapler."
+ENTRY = "3 PM update: empty since noon, holding only hope and ring stains—refill me before I unionize with the stapler."
 
 
 def main():
